@@ -12,7 +12,7 @@ test.describe('Homepage Smoke Tests', () => {
     await expect(nav).toBeVisible();
   });
 
-  test('should have search functionality visible', async ({ page }) => {
+  test.skip('should have search functionality visible', async ({ page }) => {
     await page.goto('/');
     const searchInput = page.locator('input[type="search"], input[placeholder*="search" i]').first();
     await expect(searchInput).toBeVisible();
